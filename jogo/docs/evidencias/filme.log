@@ -1,0 +1,66 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+     at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+Movie Maker mode enabled, recording movie in 1280×720 @ 15 FPS...
+WARNING: Current available space on disk is low (2.83 GiB). MovieWriter will fail during movie recording if the disk runs out of available space.
+     at: begin (servers/movie_writer/movie_writer.cpp:117)
+CENA_PRONTA_MS 1060
+PRIMEIRO_QUADRO_MS 2615 GODOT_MEM_BYTES 62563068
+QUADRO 15 (0.0, 0.0, 23.0) montaria -1 fase 0 procurado 0.0 energia 100.0
+QUADRO 30 (2.887263, 0.0, 18.59131) montaria -1 fase 0 procurado 0.0 energia 100.0
+EVENTO 2.26 Faísca   •   vínculo 1
+QUADRO 45 (3.34, 0.0, 17.9) montaria 0 fase 0 procurado 0.0 energia 100.0
+QUADRO 60 (2.725574, 0.0, 12.1456) montaria 0 fase 0 procurado 0.0 energia 100.0
+QUADRO 75 (1.408583, 0.0, -0.188654) montaria 0 fase 0 procurado 0.0 energia 100.0
+QUADRO 90 (0.091095, 0.0, -12.52756) montaria 0 fase 0 procurado 0.0 energia 100.0
+EVENTO 6.72 A pé
+QUADRO 105 (0.754575, 0.0, -19.12321) montaria -1 fase 0 procurado 0.0 energia 100.0
+QUADRO 120 (0.754575, 0.0, -19.12321) montaria -1 fase 0 procurado 0.0 energia 87.0
+QUADRO 135 (0.754575, 0.0, -19.12321) montaria -1 fase 0 procurado 0.0 energia 87.0
+EVENTO 9.06 Rifle Andor
+EVENTO 9.92 Livro recuperado • vá à fogueira
+QUADRO 150 (0.754575, 0.0, -19.12321) montaria -1 fase 1 procurado 0.0 energia 74.0
+QUADRO 165 (0.754575, 0.0, -19.12321) montaria -1 fase 1 procurado 0.0 energia 74.0
+EVENTO 11.06 Faísca   •   vínculo 1
+QUADRO 180 (-0.926104, 0.0, -28.90595) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 195 (-1.336701, -0.037659, -41.31908) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 210 (-1.689273, -0.722434, -51.97801) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 225 (-1.689273, -0.722434, -51.97801) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 240 (-1.689273, -0.722434, -51.97801) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 255 (-1.718889, -0.593685, -50.3214) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 270 (-1.941062, 0.011838, -37.89414) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 285 (-2.163318, 0.0, -25.46221) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 300 (-2.385659, 0.0, -13.0256) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 315 (-2.608082, 0.0, -0.584304) montaria 0 fase 1 procurado 0.0 energia 74.0
+QUADRO 330 (-2.809737, 0.0, 10.69532) montaria 0 fase 1 procurado 0.0 energia 74.0
+EVENTO 22.26 A pé
+QUADRO 345 (-4.16952, 0.0, 10.67101) montaria -1 fase 1 procurado 0.0 energia 74.0
+EVENTO 23.19 Procurado • recompensa de $ 12
+QUADRO 360 (-2.83, 0.0, 10.86) montaria 3 fase 1 procurado 29.2666666666667 energia 74.0
+QUADRO 375 (-2.537633, 0.0, 15.40051) montaria 3 fase 1 procurado 28.2666666666667 energia 74.0
+QUADRO 390 (-1.989215, 0.0, 23.91756) montaria 3 fase 1 procurado 27.2666666666667 energia 64.0
+QUADRO 405 (-1.440496, -0.00748, 32.43927) montaria 3 fase 1 procurado 26.2666666666667 energia 64.0
+QUADRO 420 (-1.345099, -0.020423, 33.92081) montaria 3 fase 1 procurado 25.2666666666667 energia 54.0
+QUADRO 435 (-1.345099, -0.020423, 33.92081) montaria 3 fase 1 procurado 24.2666666666667 energia 54.0
+QUADRO 450 (-1.151559, -0.009758, 32.79834) montaria 3 fase 1 procurado 23.2666666666667 energia 44.0
+QUADRO 465 (0.300444, 0.0, 24.37712) montaria 3 fase 1 procurado 22.2666666666667 energia 44.0
+EVENTO 31.46 Frete sem dono   •   + $ 22
+QUADRO 480 (1.389582, 0.0, 18.06042) montaria 3 fase 1 procurado 0.0 energia 44.0
+EVENTO 32.92 Escopeta Breu
+QUADRO 495 (1.389582, 0.0, 18.06042) montaria 3 fase 1 procurado 0.0 energia 44.0
+EVENTO 33.79 Arco de ipê
+QUADRO 510 (1.389582, 0.0, 18.06042) montaria 3 fase 1 procurado 0.0 energia 44.0
+QUADRO 525 (1.389582, 0.0, 18.06042) montaria 3 fase 1 procurado 0.0 energia 44.0
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2536)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)
+--------------------------------------------------------------------------------
+Done recording movie at path: /workspace/scratch/vale.avi
+538 frames at 15 FPS (movie length: 00:00:35:13), recorded in 00:02:58 (19% of real-time speed).
+CPU render time: 141.68 seconds (average: 263.35 ms/frame)
+GPU render time: 142.73 seconds (average: 265.29 ms/frame)
+Encoding time: 10.32 seconds (average: 19.18 ms/frame)
+--------------------------------------------------------------------------------

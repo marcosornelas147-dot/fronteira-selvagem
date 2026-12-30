@@ -1,0 +1,109 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+CENA_PRONTA_MS 1439
+OK deslocamento
+OK rotina de dez moradores
+OK cervos em movimento
+OK relógio
+OK câmera orbital
+EVENTO 1.31 Faísca   •   vínculo 1
+OK montar, galopar e criar vínculo
+EVENTO 1.76 A pé
+OK desmontar
+EVENTO 1.76 Procurado • recompensa de $ 12
+OK furto de cavalo
+OK perseguição ativa
+EVENTO 2.56 A pé
+EVENTO 2.56 Procurado • recompensa de $ 24
+OK roubo de carroça
+EVENTO 3.51 Frete sem dono   •   + $ 22
+OK secundária Frete sem dono
+EVENTO 3.56 A pé
+OK mira, dano e munição
+OK recarga
+EVENTO 5.11 Rifle Andor
+EVENTO 5.11 Livro recuperado • vá à fogueira
+OK rifle, combate e livro
+EVENTO 6.01 Escopeta Breu
+OK ataque Escopeta Breu
+EVENTO 6.91 Arco de ipê
+OK ataque Arco de ipê
+EVENTO 7.81 Faca Lume
+OK ataque Faca Lume
+OK escolha narrativa
+EVENTO 7.86 Missão concluída   •   + $ 18
+OK principal O livro das águas
+EVENTO 7.91 Caça obtida • +1 carne
+OK caça
+EVENTO 7.96 Carne para o rancho   •   + $ 14
+OK secundária Carne para o rancho
+OK menu do acampamento
+EVENTO 7.96 Abrigo melhorado • nível 1
+OK melhoria do abrigo
+OK menu gráfico
+OK mapa e rastreamento
+EVENTO 7.96 Partida salva
+EVENTO 7.96 Partida carregada
+OK salvar e carregar
+OK salvamento automático
+EVENTO 8.06 Chuva
+OK meia-noite e chuva
+EVENTO 8.56 Pescou um dourado • 1
+OK pesca
+OK evento de toque e arraste
+EVENTO 8.56 Escopeta Breu
+OK evento do botão Y
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 2 • Marca a ferro
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 3 • A tinta e o pó
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 4 • Fôlego curto
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 5 • Mesa para doze
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 6 • O preço da sede
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 7 • Pavio molhado
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 8 • Cinco rodas
+EVENTO 8.56 Procurado • recompensa de $ 18
+EVENTO 8.56 Missão concluída   •   + $ 18
+OK capítulo 9 • O cofre vazio
+EVENTO 8.61 Você despistou a lei.
+EVENTO 8.61 Missão concluída   •   + $ 18
+OK capítulo 10 • Rastro no vau
+EVENTO 8.61 Missão concluída   •   + $ 18
+OK capítulo 11 • Duas testemunhas
+EVENTO 8.66 Duelo   •   aguarde o sinal
+OK bloqueio antes do saque
+EVENTO 11.11 SAQUE!
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 12 • O sino rachado
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 13 • Caixa de pregos
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 14 • Fora do cerco
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 15 • Aço na margem
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 16 • O nome de Lia
+EVENTO 11.21 Procurado • recompensa de $ 36
+EVENTO 11.21 Missão concluída   •   + $ 18
+OK capítulo 17 • Folha de pagamento
+EVENTO 11.26 Duelo   •   aguarde o sinal
+OK bloqueio antes do saque
+EVENTO 13.71 SAQUE!
+EVENTO 13.81 Missão concluída   •   + $ 18
+OK capítulo 18 • Lei de aluguel
+EVENTO 13.86 Você despistou a lei.
+EVENTO 13.86 Missão concluída   •   + $ 18
+OK capítulo 19 • Os últimos mourões
+EVENTO 13.86 Missão concluída   •   + $ 18
+OK capítulo 20 • A quem pertence o rio
+OK final Terra comum
+EVENTO 13.86 Missão concluída   •   + $ 18
+OK final alternativo 0
+EVENTO 13.86 Missão concluída   •   + $ 18
+OK final alternativo 1
+TOTAL 55 FALHAS 0

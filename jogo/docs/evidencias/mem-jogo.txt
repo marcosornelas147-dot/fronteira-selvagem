@@ -1,0 +1,49 @@
+  mCurrentFocus=Window{bb1c570 u0 br.fronteira.valedacinza/com.godot.game.GodotAppLauncher}
+Applications Memory Usage (in Kilobytes):
+Uptime: 659256 Realtime: 659256
+
+** MEMINFO in pid 2865 [br.fronteira.valedacinza] **
+                   Pss  Private  Private  SwapPss     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap   100735   100648        0        0   131072   124171     6900
+  Dalvik Heap     1067     1004        0        0     3004     1484     1520
+ Dalvik Other      656      656        0        0                           
+        Stack       56       56        0        0                           
+       Ashmem       21        0        0        0                           
+    Other dev       16        0       16        0                           
+     .so mmap    57291     1704    52444        0                           
+    .apk mmap      758        0        0        0                           
+    .dex mmap     5268        4     4084        0                           
+    .oat mmap     1411        0        4        0                           
+    .art mmap     1635      828       68        0                           
+   Other mmap      102        4       28        0                           
+      Unknown     2614     2576        0        0                           
+        TOTAL   171630   107480    56644        0   134076   125655     8420
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:     1900
+         Native Heap:   100648
+                Code:    58240
+               Stack:       56
+            Graphics:        0
+       Private Other:     3280
+              System:     7506
+ 
+               TOTAL:   171630       TOTAL SWAP PSS:        0
+ 
+ Objects
+               Views:        8         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:        2        AssetManagers:        0
+       Local Binders:       13        Proxy Binders:       29
+       Parcel memory:        4         Parcel count:       19
+    Death Recipients:        0      OpenSSL Sockets:        0
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 

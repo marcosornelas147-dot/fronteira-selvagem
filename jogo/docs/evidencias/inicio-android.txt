@@ -1,0 +1,7 @@
+12-30 16:00:05.426  2865  2865 D Godot   : renderingDevice: opengl3 (ProjectSettings)
+12-30 16:00:06.107  2865  2886 I godot   : Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+12-30 16:00:07.762  2865  2886 I godot   : OpenGL API OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.17841 git hash: 5fa2e61da947)) - Compatibility - Using Device: Google (Google Inc. (Google)) - Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.2.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0))
+12-30 16:00:18.448  2865  2886 V Godot   : OnGodotSetupCompleted
+12-30 16:04:24.806  2865  2886 I godot   : CENA_PRONTA_MS 246377
+12-30 16:04:24.824  2865  2886 V Godot   : OnGodotMainLoopStarted
+12-30 16:06:18.485  2865  2886 I godot   : PRIMEIRO_QUADRO_MS 360056 GODOT_MEM_BYTES 0

@@ -1,0 +1,2 @@
+1617 nós, 1216 malhas, 874016 triângulos nas malhas únicas, 118 materiais.
+Orientação das faces, sinal positivo 1216 negativo 0

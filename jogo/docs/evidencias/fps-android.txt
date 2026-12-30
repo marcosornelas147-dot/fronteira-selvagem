@@ -1,0 +1,5 @@
+Quadros apresentados: 22
+Intervalo em s: 107.126
+FPS: 0.196
+Mediana em ms: 4547.796
+Primeiro e último carimbos: 556568064637 663694319246

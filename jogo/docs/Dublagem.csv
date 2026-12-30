@@ -1,0 +1,35 @@
+﻿ID,Personagem,Contexto,Texto em português do Brasil,Direção de voz
+ATO_01,Lia,O livro das águas,"Nilo, a escritura da nascente está com o vigia de Bentes. É nossa última prova.",Baixo e urgente. Enfatize última prova.
+ATO_02,Téo,Marca a ferro,Há uma segunda marca na capa. Gravei aquele ferro para o xerife.,Reconhece o próprio trabalho e baixa a voz no nome do cliente.
+ATO_03,Lia,A tinta e o pó,"Antes de virar xerife, Vítor falsificava selos. Veja quem recebeu a última remessa.",Mantenha o foco na pista do correio.
+ATO_04,Nilo,Fôlego curto,Se eu voltar a pé pela estrada vão me reconhecer. Preciso de uma sela.,"Fala para si, antes de escolher a montaria."
+ATO_05,Dora,Mesa para doze,A água já não chega aqui. Se trouxer carne eu ponho mais uma panela no fogo.,"Firme, com a naturalidade de quem cozinha para muita gente."
+ATO_06,Nilo,O preço da sede,O rio não secou. Alguém fechou a comporta da mina.,Respira e muda o tom quando percebe a fraude.
+ATO_07,Téo,Pavio molhado,A quadrilha dos Cães de Sal guarda ali as novas matrizes do selo.,Indica a mina sem se aproximar da entrada.
+ATO_08,Dora,Cinco rodas,Achei um eixo sobressalente. Com a carroça inteira eu tiro as famílias do vale.,Entusiasmo contido ao reconhecer o eixo.
+ATO_09,Lia,O cofre vazio,Não quero o dinheiro. Quero os títulos de dívida que compraram com ele.,Breve pausa depois de dinheiro.
+ATO_10,Nilo,Rastro no vau,Se cruzar o leito agora eles perdem o rastro. Os papéis vão na bota.,"Sem fôlego, enquanto esconde os títulos."
+ATO_11,Téo,Duas testemunhas,Quem lacrou o cofre dorme no Astro. Ele só fala com quem ainda tem nome na rua.,Começa em segredo e termina com uma condição.
+ATO_12,Ivo,O sino rachado,"Só uma bala, Nilo. Quem ficar de pé responde pela cidade.",Provoca com calma. Não grite.
+ATO_13,Dora,Caixa de pregos,"O povo vai abrir uma vala à mão. Preciso de pás, madeira e pregos.",Enumera as ferramentas sem cerimônia.
+ATO_14,Téo,Fora do cerco,Não me deixe para trás. Conheço um caminho por baixo da comporta.,"Fôlego curto, tom de súplica."
+ATO_15,Nilo,Aço na margem,Os homens de Bentes chegaram primeiro. Atravesso quando o fogo cessar.,Comanda o grupo com frases curtas.
+ATO_16,Lia,O nome de Lia,"Bentes é meu pai. Se eu assinar a denúncia, perco tudo que era da minha mãe.",Confissão íntima. Deixe a dúvida na última palavra.
+ATO_17,Dora,Folha de pagamento,A prova do suborno está na gaveta. Leve também o livro de fiado.,Acelere a segunda frase como um lembrete.
+ATO_18,Vítor,Lei de aluguel,Acha que o povo vai eleger um ladrão de cavalos? Saque logo.,"Desprezo pela pergunta, irritação na ordem."
+ATO_19,Téo,Os últimos mourões,A corrente leva as cercas se eu puxar esta alavanca. Vá na frente.,"Voz sobre o barulho da água, sem gritar."
+ATO_20,Lia,A quem pertence o rio,A água correu. Basta uma assinatura para passar o vale ao povo ou ao novo dono.,Pausa após a primeira frase. Aguarda uma resposta.
+RUA_01,Lia,Tipógrafa,Bentes cerca até o que corre debaixo da terra.,Resposta curta a uma abordagem na rua.
+RUA_02,Téo,Ferreiro,Deixe a lâmina aqui e eu tiro os dentes dela.,Resposta curta a uma abordagem na rua.
+RUA_03,Dora,Cozinheira,Tem sopa para quem trouxer carne.,Resposta curta a uma abordagem na rua.
+RUA_04,Ivo,Capataz,Não se compra tempo neste lugar.,Resposta curta a uma abordagem na rua.
+RUA_05,Luís,Carteiro,A mala veio mais leve do que saiu.,Resposta curta a uma abordagem na rua.
+RUA_06,Rui,Bancário,Dívida não morre com o devedor.,Resposta curta a uma abordagem na rua.
+RUA_07,Rosa,Vaqueira,"Rédea curta, mão leve.",Resposta curta a uma abordagem na rua.
+RUA_08,Lino,Alfaiate,Essa sua camisa já viu dias melhores.,Resposta curta a uma abordagem na rua.
+RUA_09,Ari,Armeiro,Nunca guarde pólvora perto do lampião.,Resposta curta a uma abordagem na rua.
+RUA_10,Vítor,Xerife,Guarde a arma. Estou de olho.,Resposta curta a uma abordagem na rua.
+FIM_01,Narração,Epílogo,O dono da seca — Nilo compra o vale. O primeiro portão novo traz seu nome.,Aguarde um segundo entre o título e o desfecho.
+FIM_02,Narração,Epílogo,A última travessia — A água é livre. A cidade pede que Nilo parta antes da manhã.,Aguarde um segundo entre o título e o desfecho.
+FIM_03,Narração,Epílogo,Terra comum — Lia lê a escritura em praça aberta. Pela primeira vez Nilo fica para a colheita.,Aguarde um segundo entre o título e o desfecho.
+LIVRO_01,Lia,Escolha na fogueira,"Com esse livro podemos provar a fraude. Se Bentes comprar seu silêncio, quem vai dar de beber ao vale?",Baixe a voz na pergunta.

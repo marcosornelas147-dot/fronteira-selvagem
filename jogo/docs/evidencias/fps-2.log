@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+WARNING: Could not set V-Sync mode, as changing V-Sync mode is not supported by the graphics driver.
+at: set_use_vsync (platform/linuxbsd/x11/gl_manager_x11.cpp:372)
+OpenGL API 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 19.1.7, 256 bits)
+
+CENA_PRONTA_MS 875
+PRIMEIRO_QUADRO_MS 2146 GODOT_MEM_BYTES 0
+INICIO_EXTERNO_MS 2643
+METRICAS {"draws":940.0,"fps":2.6326849059662,"frames":60,"mediana_ms":378.073,"p95_ms":484.719,"ram_godot":0,"triangulos":757197.0}
+WARNING: 2 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+at: cleanup (core/object/object.cpp:2536)
+ERROR: 1 resources still in use at exit (run with --verbose for details).
+at: clear (core/io/resource.cpp:822)
+RSS_MAX_KiB 564184

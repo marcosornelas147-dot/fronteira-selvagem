@@ -1,0 +1,51 @@
+diff --git b/ensaio.gd a/ensaio.gd
+index 8dfdb26..03eebef 100644
+--- b/ensaio.gd
++++ a/ensaio.gd
+@@ -13,11 +13,6 @@ func check(cond,n):
+ 	if not cond: failures+=1
+ 	print("OK " if cond else "FALHA ",n)
+ 
+-func silence_before_exit():
+-	g.silent=true
+-	g.wind.stop()
+-	for clip in g.audio: clip.stop()
+-
+ func tick(dt):
+ 	var f=g.frame
+ 	if g.test=="qa" and f==3: test()
+@@ -44,7 +39,6 @@ func tick(dt):
+ 		if f==19:
+ 			shot("06-mapa")
+ 			g.show_menu("escolha")
+-		if f==21: silence_before_exit()
+ 		if f==24:
+ 			shot("07-escolha")
+ 			g.get_tree().quit()
+@@ -52,8 +46,7 @@ func tick(dt):
+ 		if f==6:
+ 			start=Time.get_ticks_usec()
+ 			last=start
+-		if f==69: g.get_tree().quit()
+-		if f>6 and f<=66:
++		if f>6:
+ 			var now=Time.get_ticks_usec()
+ 			loads.append((now-last)*.001)
+ 			last=now
+@@ -61,7 +54,7 @@ func tick(dt):
+ 			if f==66:
+ 				loads.sort()
+ 				print("METRICAS ",JSON.stringify({"frames":60,"fps":60000000./(now-start),"mediana_ms":loads[30],"p95_ms":loads[56],"ram_godot":OS.get_static_memory_usage(),"draws":Performance.get_monitor(Performance.RENDER_TOTAL_DRAW_CALLS_IN_FRAME),"triangulos":Performance.get_monitor(Performance.RENDER_TOTAL_PRIMITIVES_IN_FRAME)}))
+-				silence_before_exit()
++				g.get_tree().quit()
+ 	if g.test=="filme": record_run(f)
+ 
+ func wait_sim(n):
+@@ -240,7 +233,6 @@ func record_run(f):
+ 	elif f==495: g.action("gun")
+ 	elif f==508: g.action("gun")
+ 	elif f==523: g.action("reload")
+-	elif f==535: silence_before_exit()
+ 	elif f==538: g.get_tree().quit()
+ 	if f%15==0: print("QUADRO ",f," ",g.hero.position," montaria ",g.riding," fase ",g.phase," procurado ",g.wanted," energia ",g.hp)
+ 
