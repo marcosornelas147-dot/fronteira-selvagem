@@ -1,0 +1,7 @@
+.DS_Store
+*.keystore
+*.jks
+*.pem
+.env
+.env.*
+export_credentials.cfg

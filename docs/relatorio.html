@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151310">
+<title>Relatório de testes • Fronteira Selvagem • Faroeste para Android e Linux</title>
+<meta name="description" content="Baixe o protótipo de Fronteira Selvagem em português. Assista à gameplay, veja capturas e consulte o relatório de testes, o guia e o código.">
+<link rel="icon" href="art/icon.png"><link rel="stylesheet" href="estilo.css"><script defer src="site.js"></script>
+</head>
+<body id="topo">
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html#topo"><img src="art/icon.png" alt="" width="48" height="48">Fronteira Selvagem</a>
+<button class="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="menu" aria-label="Navegação principal">
+<a href="index.html#gameplay">Gameplay</a><a href="index.html#galeria">Galeria</a><a href="index.html#downloads">Downloads</a><a href="guia.html">Guia</a><a href="relatorio.html">Relatório</a><a class="git" href="https://github.com/marcosornelas147-dot/fronteira-selvagem">GitHub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+</nav>
+</div></header>
+<main id="principal"><article class="wrap"><a class="textlink" href="index.html#downloads"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg> Voltar aos downloads</a><div class="eyebrow">Fronteira Selvagem • 0.1.0</div><h1>Relatório de testes</h1>
+ <div class="actions"><a class="btn" download href="arquivos/Relatorio-de-testes.md"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Baixar em Markdown</a><button class="btn ghost" id="print">Imprimir ou salvar em PDF</button></div>
+ <p><strong>Resultado.</strong> O APK foi instalado e exibiu o jogo 3D no emulador Android 9 x86_64. Um toque mudou a arma, arrastos moveram o personagem e a câmera, e o botão de pausa abriu o menu. A execução no emulador foi lenta demais para jogar em tempo real. O desempenho em celulares ARM permanece desconhecido.</p>
+<h2 id="pacote-entregue">Pacote entregue</h2>
+<ul>
+<li>Godot 4.7.2, renderizador de compatibilidade OpenGL ES 3, interface em português do Brasil.</li>
+<li>Arquivo Fronteira-Selvagem.apk, 105.543.961 bytes, identificador br.fronteira.valedacinza, versão 0.1.0, código 1.</li>
+<li>O manifesto indica API mínima 24 e alvo 36. A inspeção com aapt encontrou bibliotecas arm64-v8a, armeabi-v7a e x86_64. Só a versão x86_64 foi executada. O manifesto não pede permissão de internet.</li>
+<li>Assinatura local de desenvolvimento validada pelo apksigner nos esquemas v2 e v3. APK para teste, sem publicação ou credenciais de loja.</li>
+<li>SHA-256 do APK em hexadecimal</li>
+</ul>
+<pre><code>b7fd97242c7b64e2049c910844937515ef89fd7c7339763c7caa5a3264e95e89</code></pre>
+<p>A máquina não possuía editor e licença do Unity ou Unreal Engine. Por isso o jogo principal foi criado e exportado em Godot. O pacote Unity URP é uma base independente em C# para Unity 2022.3.50f1. Ele contém malhas, materiais, um importador de cena, controles e uma adaptação parcial da primeira missão e das duas secundárias. Os dois arquivos C# passaram por verificação de sintaxe com Tree-sitter. O arquivo de geometria foi lido integralmente por um verificador Python, com 1.617 nós, 1.216 malhas e 118 combinações de material. A compilação, a renderização e a exportação no editor Unity continuam sem teste.</p>
+<h2 id="medições">Medições</h2>
+<div class="overflow" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Ambiente</th>
+<th>Amostra e condição</th>
+<th style="text-align: right;">FPS médio</th>
+<th style="text-align: right;">Tempo até o primeiro quadro da cena</th>
+<th style="text-align: right;">Memória do processo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>APK Android 9 emulado, 832 × 468</td>
+<td>22 quadros apresentados em 107,126 s</td>
+<td style="text-align: right;">0,196</td>
+<td style="text-align: right;">360,056 s</td>
+<td style="text-align: right;">167,6 MiB de PSS em uma medição durante a partida</td>
+</tr>
+<tr class="even">
+<td>Executável Linux, 1280 × 720</td>
+<td>60 intervalos após o aquecimento, marcha na rua</td>
+<td style="text-align: right;">2,633</td>
+<td style="text-align: right;">2,146 s</td>
+<td style="text-align: right;">551,0 MiB de pico de RSS</td>
+</tr>
+<tr class="odd">
+<td>Código-fonte no Godot Linux, 1280 × 720</td>
+<td>Repetição de 60 intervalos com ajuste de encerramento dos testes</td>
+<td style="text-align: right;">2,482</td>
+<td style="text-align: right;">3,563 s</td>
+<td style="text-align: right;">505,5 MiB de pico de RSS</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Interpretação.</strong> Todas as execuções usaram renderização por software e dividiram uma máquina de dois núcleos de CPU efetivos. O emulador usou TCG sem KVM, 1.536 MiB de RAM configurada, ANGLE e SwiftShader. O Linux usou Mesa llvmpipe. O processador hospedeiro executou também os serviços de emulação. Nenhum resultado mede o desempenho de uma GPU de celular. As metas de 30 e 60 FPS não foram alcançadas nas execuções observadas. Não há validação de estabilidade em aparelho de 4 GB, consumo de bateria, aquecimento, pareamento Bluetooth ou ABI ARM.</p>
+<p>O tempo da tabela começa na inicialização do nó principal e termina no primeiro sinal de fim de desenho do Godot. No Android, a preparação da cena consumiu 246,377 s. O início solicitado por ADB ocorreu às 16:00:01 e o primeiro quadro foi registrado às 16:06:18 no relógio do ambiente, cerca de 377 s no total. O retorno da atividade pelo Android em 8,795 s não representa uma partida pronta. O sistema exibiu uma janela de espera da interface do Android durante a inicialização. Após escolher aguardar, o aplicativo retomou o foco. A sessão foi uma atualização da versão piloto no mesmo emulador.</p>
+<p>A medição de FPS no Android usou os tempos de apresentação da superfície do jogo no SurfaceFlinger. Foram excluídos os zeros e os dois quadros da abertura. O cálculo utilizou 21 intervalos entre 22 quadros, com mediana de 4.547,8 ms. O PSS de 171.630 KiB foi obtido com dumpsys meminfo após a abertura da cidade. Ele não inclui toda a memória do emulador ou da GPU hospedeira. O RSS no Linux foi lido por getrusage. Os dois indicadores não são diretamente comparáveis.</p>
+<p>No Linux, o executável teve mediana de 378,1 ms por quadro e percentil 95 de 484,7 ms. O contador no fim da amostra indicou 940 chamadas de desenho e 757.197 primitivas. A área densa da cidade, a criação de geometria ao iniciar e a quantidade de chamadas de desenho são as primeiras prioridades para otimização. A taxa fixa do vídeo não foi usada como resultado de desempenho.</p>
+<h2 id="cobertura-executada">Cobertura executada</h2>
+<div class="overflow" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Verificação</th>
+<th>Método</th>
+<th>Resultado observado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mecânicas e campanha</td>
+<td>Suíte de 55 verificações no Godot Linux, em modo sem janela</td>
+<td>55 passaram, 0 falharam</td>
+</tr>
+<tr class="even">
+<td>HUD por toque</td>
+<td>11 verificações com eventos de toque e redesenho em uma janela Linux 1440 × 648, proporção 20:9</td>
+<td>11 passaram, 0 falharam</td>
+</tr>
+<tr class="odd">
+<td>Android</td>
+<td>APK instalado no emulador, ações com ADB e capturas de tela</td>
+<td>Cena 3D, troca de revólver para rifle, avanço, giro de câmera, pausa e acesso aos gráficos confirmados</td>
+</tr>
+<tr class="even">
+<td>Gameplay gravada</td>
+<td>Execução Linux com controlador de teste e Movie Maker do Godot</td>
+<td>538 quadros decodificados em H.264 com áudio AAC, duração de 35,87 s</td>
+</tr>
+<tr class="odd">
+<td>Arte e entrega</td>
+<td>Verificação das dimensões das texturas, leitura do binário de malhas, inspeção do APK e integridade dos arquivos ZIP</td>
+<td>Texturas principais 2048 × 2048, pacote com três ABIs</td>
+</tr>
+</tbody>
+</table></div>
+<p>Os ensaios exercitaram movimentação, câmera, montaria e desmontagem, resistência, vínculo, roubo de cavalo e carroça, perseguição, dano, recarga, ataque com as cinco armas, comportamento dos NPCs, cervos, caça, pesca, abrigo, clima, relógio, gráficos, salvamento e leitura de estado. Houve um evento simulado de botão Y de controle. O ensaio de interface testou dois dedos simultâneos, disparo, troca de arma, recarga, pausa, gráficos, salvamento e marcação de destino.</p>
+<p>A campanha possui 20 etapas com falas e três epílogos. As verificações colocam o jogador perto dos objetivos e preparam condições, como carne no inventário, montaria e posição da escolta. Exercitam os gatilhos, os dois duelos, as escolhas e os finais. Não houve uma campanha manual completa do começo ao fim. O vídeo usa deslocamento contínuo por comandos programados. Na primeira missão ele mostra o combate e a recuperação do livro. A decisão na fogueira foi verificada separadamente. As duas secundárias passaram na suíte. Nem toda essa cobertura foi repetida no Android.</p>
+<h2 id="problemas-encontrados-e-correções">Problemas encontrados e correções</h2>
+<ol type="1">
+<li>Um método inexistente de interseção de retângulo interrompia a busca de alvos. A checagem agora usa volumes 3D. Os testes de mira e de dano passaram.</li>
+<li>A honra obtida por ajudar o rancho e escoltar Téo não alterava o desfecho como previsto no ensaio. As ações passaram a recompensar o jogador. Os três epílogos foram alcançados com estados de teste diferentes.</li>
+<li>O painel de munição sobrepunha parte do relógio no celular. Foi reposicionado e conferido nas novas capturas.</li>
+<li>A versão piloto apresentou falha de ligação de shader no tradutor OpenGL antigo do emulador. O projeto limita o total de luzes e as luzes por objeto. A rodada final também mudou o renderizador emulado para ANGLE com SwiftShader. O erro não reapareceu. Como os dois fatores mudaram, não foi isolada a causa e a compatibilidade com o tradutor antigo permanece incerta.</li>
+<li>A saída automática dos testes com áudio em Linux indicou um recurso de vento ainda em uso. O controlador de testes incluído no código-fonte passou a parar o áudio três quadros antes de sair. A repetição terminou sem esse aviso. Esse ajuste do controlador foi posterior aos binários e não altera o caminho de jogo normal. O arquivo de restauração em docs/evidencias permite obter a versão exata de ensaio.gd incluída nos binários.</li>
+</ol>
+<h2 id="o-que-ainda-falta">O que ainda falta</h2>
+<p>O mapa tem uma cidade, faixas de vegetação, uma mina externa, uma área seca, um rio e um acampamento. Os prédios funcionam por interação nas fachadas. A planta tem cerca de 314 × 314 m percorríveis. As malhas e animações são procedurais, com visual estilizado. Há interseções de modelos e simplificações na condução e no comportamento dos NPCs. O nível de detalhe, a anatomia, a iluminação e o movimento ainda não atingem o fotorrealismo pedido.</p>
+<p>Não há sistema completo de trens, várias cidades e fazendas, interiores exploráveis, assaltos em múltiplas etapas, dublagem, trilha musical ou navegação por estradas. A vegetação é distribuída em setores. O restante do terreno e da cidade é criado na abertura. Há reutilização de efeitos e de personagens em quantidade fixa. Não há streaming integral da região nem pacotes de conteúdo separados.</p>
+<h2 id="evidências-e-reprodução">Evidências e reprodução</h2>
+<p>As capturas numeradas de 01 a 07 são da versão Linux. Algumas usam posicionamento de teste e a interface móvel. As de 08 em diante vieram diretamente do emulador Android. O vídeo é uma gravação do motor no Linux em 1280 × 720 a 15 quadros por segundo de simulação, renderizada em cerca de 178 segundos e codificada em MP4. O percurso inclui exploração, cavalo, combate, armas, roubo de carroça, perseguição e devolução. Não é gravação em velocidade real de um aparelho Android.</p>
+<p>O código-fonte inclui os registros em docs/evidencias, o guia de execução e a planilha para dublagem. Os testes podem ser repetidos a partir da raiz do projeto com Godot 4.7.2 e os comandos abaixo. O segundo e o terceiro exigem uma sessão gráfica.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--headless</span> <span class="at">--fixed-fps</span> 30 <span class="at">--</span> qa</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--resolution</span> 1440x648 <span class="at">--audio-driver</span> Dummy <span class="at">--fixed-fps</span> 15 <span class="at">--script</span> tools/toques.gd</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/medir.py</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> tools/tempos.py docs/evidencias/frames-jogo.txt</span></code></pre></div>
+</article></main>
+<footer><div class="wrap"><a href="index.html#topo" class="brand"><img src="art/icon.png" alt="" width="38" height="38">Fronteira Selvagem</a><span>Versão 0.1.0 &nbsp; • &nbsp; Português do Brasil</span><a href="#topo">Voltar ao topo <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></div></footer>
+</body></html>

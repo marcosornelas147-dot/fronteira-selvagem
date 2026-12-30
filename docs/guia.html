@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151310">
+<title>Guia do jogador • Fronteira Selvagem • Faroeste para Android e Linux</title>
+<meta name="description" content="Baixe o protótipo de Fronteira Selvagem em português. Assista à gameplay, veja capturas e consulte o relatório de testes, o guia e o código.">
+<link rel="icon" href="art/icon.png"><link rel="stylesheet" href="estilo.css"><script defer src="site.js"></script>
+</head>
+<body id="topo">
+<a class="skip" href="#principal">Pular para o conteúdo</a>
+<header><div class="wrap bar">
+<a class="brand" href="index.html#topo"><img src="art/icon.png" alt="" width="48" height="48">Fronteira Selvagem</a>
+<button class="toggle" aria-label="Menu" aria-controls="menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+<nav id="menu" aria-label="Navegação principal">
+<a href="index.html#gameplay">Gameplay</a><a href="index.html#galeria">Galeria</a><a href="index.html#downloads">Downloads</a><a href="guia.html">Guia</a><a href="relatorio.html">Relatório</a><a class="git" href="https://github.com/marcosornelas147-dot/fronteira-selvagem">GitHub <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+</nav>
+</div></header>
+<main id="principal"><article class="wrap"><a class="textlink" href="index.html#downloads"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg> Voltar aos downloads</a><div class="eyebrow">Fronteira Selvagem • 0.1.0</div><h1>Guia do jogador</h1>
+ <div class="actions"><a class="btn" download href="arquivos/Guia.md"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Baixar em Markdown</a><button class="btn ghost" id="print">Imprimir ou salvar em PDF</button></div>
+ <p>Uma fatia jogável de faroeste em português do Brasil. Em Pó de Cobre, Nilo tenta sair da vida de fora da lei. Lia, uma tipógrafa, pede que ele recupere um livro com a escritura da última nascente da região. O dono do gado já comprou o xerife e agora quer comprar o silêncio de Nilo.</p>
+<h2 id="comece-pela-rua-principal">Comece pela rua principal</h2>
+<p>A cidade fica no centro do Vale da Cinza. O norte aponta para o moinho, a mata e o rio. O primeiro objetivo está a cerca de 56 metros do início.</p>
+<ol type="1">
+<li>Vá até <strong>Faísca</strong>, o cavalo castanho à direita. Toque em <strong>Montar</strong>. As outras montarias pertencem ao estábulo. Tomá-las sem pagar gera uma recompensa pela sua captura.</li>
+<li>Siga o marcador amarelo até o moinho. Desça a uns 15 metros do vigia. Use o botão de mira, enquadre o alvo e ataque. O livro é recolhido automaticamente. Mantenha a mira perto do adversário e confira se o retículo ficou vermelho.</li>
+<li>Vá à fogueira ao nordeste do moinho. A decisão sobre o livro afeta a honra e a recompensa. Depois de ler o diálogo, confirme a opção para avançar.</li>
+<li>Abra o diário pelo minimapa. Selecione uma das duas tarefas secundárias ou volte a acompanhar a campanha. Um toque no mapa maior coloca um destino próprio. Para limpar esse destino, volte a selecionar uma missão.</li>
+</ol>
+<p><strong>Carne para o rancho.</strong> Cace um cervo na mata, aproxime-se da fogueira com uma porção de carne e receba a recompensa. Guarde a carne até a entrega.</p>
+<p><strong>Frete sem dono.</strong> Tome a carroça estacionada perto do hotel e leve-a à frente do estábulo no lado oposto da rua, perto da entrada sul da cidade. A entrega encerra a perseguição. Uma seta no minimapa indica sua orientação. O mapa traça a direção em linha reta.</p>
+<h2 id="comandos-do-jogo-godot">Comandos do jogo Godot</h2>
+<div class="overflow" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Ação</th>
+<th>Tela</th>
+<th>Teclado e mouse</th>
+<th>Controle mapeado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Andar ou conduzir</td>
+<td>Arraste à esquerda</td>
+<td>WASD</td>
+<td>Analógico esquerdo</td>
+</tr>
+<tr class="even">
+<td>Girar a câmera</td>
+<td>Arraste à direita</td>
+<td>Setas ou arraste com botão direito</td>
+<td>Analógico direito</td>
+</tr>
+<tr class="odd">
+<td>Alternar corrida</td>
+<td>Passo ou Correr</td>
+<td>Shift</td>
+<td>Clique no analógico esquerdo</td>
+</tr>
+<tr class="even">
+<td>Interagir, montar e descer</td>
+<td>Botão central perto do alvo</td>
+<td>E ou Enter</td>
+<td>A</td>
+</tr>
+<tr class="odd">
+<td>Alternar mira</td>
+<td>Retículo menor</td>
+<td>F</td>
+<td>LB</td>
+</tr>
+<tr class="even">
+<td>Atacar</td>
+<td>Retículo maior</td>
+<td>Clique esquerdo ou espaço</td>
+<td>RT ou RB</td>
+</tr>
+<tr class="odd">
+<td>Trocar arma</td>
+<td>Arma</td>
+<td>Q</td>
+<td>Y</td>
+</tr>
+<tr class="even">
+<td>Recarregar</td>
+<td>Recar.</td>
+<td>R</td>
+<td>X</td>
+</tr>
+<tr class="odd">
+<td>Mapa e missões</td>
+<td>Minimapa no lado esquerdo</td>
+<td>M</td>
+<td>Back</td>
+</tr>
+<tr class="even">
+<td>Pausa</td>
+<td>Duas barras</td>
+<td>P ou Esc</td>
+<td>Start</td>
+</tr>
+<tr class="odd">
+<td>Navegar e confirmar</td>
+<td>Toque na opção</td>
+<td>Setas verticais e Enter</td>
+<td>Direcional vertical e A</td>
+</tr>
+<tr class="even">
+<td>Salvar</td>
+<td>Pausa, Salvar agora</td>
+<td>F5</td>
+<td>Pelo menu</td>
+</tr>
+</tbody>
+</table></div>
+<p>Na versão Android, use o aparelho na horizontal. O jogo aceita eventos de controle pelo sistema de entrada do Godot. Os testes de controle utilizaram eventos simulados. O pareamento Bluetooth em um aparelho real continua pendente.</p>
+<h3 id="recursos">Recursos</h3>
+<p>O revólver Brasa tem seis disparos, o rifle Andor oito e a escopeta Breu dois. O arco de ipê precisa de uma nova flecha a cada tiro. A faca Lume serve para combate próximo. Há recarga automática ao tentar disparar com o pente vazio, se houver reserva.</p>
+<p>Aproxime-se da fachada de uma loja a pé para abrir o serviço. A alfaiataria troca a cor da camisa. O estábulo vende Névoa e Carvão e permite trocar a manta da última montaria. O hotel avança até o amanhecer. Para quitar a recompensa, procure o correio ou o xerife. A cobrança permanece depois que a perseguição termina, salvo quando a missão a cancela.</p>
+<p>No acampamento, use duas ervas amarelas para preparar um tônico ou asse uma porção de carne ou peixe. Para pescar, aproxime-se da água a pé. Cada melhoria do abrigo acrescenta uma caixa e fornece munição após o descanso.</p>
+<p>O menu de gráficos permite alterar resolução, sombras, visão, vegetação e efeitos. A opção inicial no Android é Médio. Em dispositivos com pouca folga, experimente Baixo. As metas de 30 e 60 FPS são limites configurados que ainda dependem de validação em hardware móvel.</p>
+<p>O salvamento em <code>user://vale_01.json</code> é local. Há um espaço compartilhado pelo salvamento manual e pelo automático, a cada 24 segundos de simulação, ao terminar missões e ao suspender o aplicativo. São preservados posição, inventário, montarias, capítulo, honra, dinheiro e preferências. Os NPCs e os confrontos em andamento são recriados ao carregar. Desinstalar o aplicativo pode apagar a partida.</p>
+<h2 id="projeto-e-reprodução">Projeto e reprodução</h2>
+<p>O APK e o executável Linux são exportações do <strong>Godot 4.7.2</strong>, renderizador de compatibilidade com OpenGL ES 3. A versão Unity URP está separada em <code>UnityURP/</code>. Seu README descreve o importador e o que ainda falta testar. Os modelos e materiais foram criados para este projeto. O código não baixa recursos durante o jogo.</p>
+<div class="overflow" tabindex="0"><table>
+<thead>
+<tr class="header">
+<th>Caminho</th>
+<th>Responsabilidade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>project.godot e Vale.tscn</td>
+<td>Inicialização do jogo</td>
+</tr>
+<tr class="even">
+<td>game.gd</td>
+<td>Entrada, movimento, combate, diálogos, IA, transporte, progresso e persistência</td>
+</tr>
+<tr class="odd">
+<td>oficina.gd</td>
+<td>Malhas procedurais dos personagens, cavalos, fauna e equipamentos</td>
+</tr>
+<tr class="even">
+<td>vale.gd</td>
+<td>Cidade, terreno, mata, luz, vegetação em setores e rio</td>
+</tr>
+<tr class="odd">
+<td>ceu.gdshader, solo.gdshader, agua.gdshader</td>
+<td>Céu, solo e água</td>
+</tr>
+<tr class="even">
+<td>painel.gd</td>
+<td>HUD, comandos por toque, diálogos, mapa e menus</td>
+</tr>
+<tr class="odd">
+<td>roteiro.gd</td>
+<td>Títulos, falas, locais e gatilhos da campanha</td>
+</tr>
+<tr class="even">
+<td>art/</td>
+<td>Texturas, fontes, ícone e efeitos sonoros</td>
+</tr>
+<tr class="odd">
+<td>docs/Dublagem.csv</td>
+<td>34 entradas para gravação em português do Brasil</td>
+</tr>
+<tr class="even">
+<td>ensaio.gd</td>
+<td>Ensaios automatizados e controle da gravação</td>
+</tr>
+<tr class="odd">
+<td>tools/</td>
+<td>Geradores, medição, planilha de voz e ponte para Unity</td>
+</tr>
+</tbody>
+</table></div>
+<p>Abra o arquivo project.godot no Godot 4.7.2 e pressione F5. Os arquivos de arte necessários já estão incluídos. A primeira importação prepara as texturas. Para usar o terminal na raiz do projeto, execute os comandos abaixo. Os ensaios usam partidas separadas.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--headless</span> <span class="at">--import</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--headless</span> <span class="at">--fixed-fps</span> 30 <span class="at">--</span> qa</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--audio-driver</span> Dummy <span class="at">--disable-vsync</span> <span class="at">--</span> medir</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--write-movie</span> gameplay.avi <span class="at">--fixed-fps</span> 15 <span class="at">--disable-vsync</span> <span class="at">--</span> filme</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--headless</span> <span class="at">--export-release</span> Linux /caminho/Fronteira.x86_64</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="ex">godot</span> <span class="at">--headless</span> <span class="at">--export-release</span> Android /caminho/Fronteira.apk</span></code></pre></div>
+<p>A exportação requer os modelos de exportação oficiais da mesma versão. No Android, configure JDK e SDK nas preferências do editor e informe sua própria chave de assinatura em <code>GODOT_ANDROID_KEYSTORE_RELEASE_PATH</code>, <code>GODOT_ANDROID_KEYSTORE_RELEASE_USER</code> e <code>GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD</code>. A chave privada do APK de teste não está no projeto. Compilações locais com outra chave precisam de um identificador distinto se o APK fornecido já estiver instalado. O script de medição externa em Linux requer Python e stdbuf. Os geradores de arte e áudio usam Python, NumPy, SciPy e Pillow. A geração da planilha é opcional e depende apenas da biblioteca padrão.</p>
+<h3 id="limites-desta-versão">Limites desta versão</h3>
+<p>A área percorrível tem cerca de 314 × 314 metros. Os outros acidentes de relevo formam o horizonte. Os prédios têm fachadas e serviços por interação. A mina tem uma entrada, sem túneis. O jogo usa animação procedural, modelos estilizados e materiais com mapas de relevo. Ainda há interseções de peças de roupa, personagens, vegetação e carroça. Não há física completa dos eixos ou navegação com desvio de obstáculos. A cidade, a faixa de mata e as formações desérticas compartilham a mesma região.</p>
+<p>Os capítulos posteriores ao primeiro reutilizam os locais e sistemas existentes. Alguns avançam por proximidade, inclusive o assalto ao banco. Os duelos bloqueiam disparos até o sinal. A pesca é uma ação simples. O clima altera iluminação e sobreposições. A água usa cor e brilho animados. O contato com o solo usa sombras locais aproximadas. O mundo ainda não inclui trens, outras cidades, fazendas funcionais, interiores, grandes florestas, assaltos em várias fases, reflexos completos, oclusão ambiente em tela ou simulação de pelos. Não há vozes gravadas nem trilha musical. Há efeitos de vento, disparos, passos, cascos e recarga.</p>
+<p>O Godot usa a licença MIT. As fontes Rye e Oswald são distribuídas com os textos da SIL Open Font License em art/. Consulte também docs/LICENCAS.md.</p>
+</article></main>
+<footer><div class="wrap"><a href="index.html#topo" class="brand"><img src="art/icon.png" alt="" width="38" height="38">Fronteira Selvagem</a><span>Versão 0.1.0 &nbsp; • &nbsp; Português do Brasil</span><a href="#topo">Voltar ao topo <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></a></div></footer>
+</body></html>
